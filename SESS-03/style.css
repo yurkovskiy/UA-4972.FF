@@ -1,0 +1,36 @@
+p, h1, h2 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+h1 {
+    color: blue;
+    font-size: 240%;
+}
+
+article > h1 {
+    color: green;
+}
+
+.arth {
+    color: yellow;
+}
+
+#art2 {
+    color:crimson;
+}
+
+h1#art2 {
+    color: grey;
+}
+
+[id] {
+    font-size: 3em;
+}
+
+article > h1#art2 {
+    color: violet;
+}
+
+article > h1#art2.arth {
+    color: lightseagreen;
+}

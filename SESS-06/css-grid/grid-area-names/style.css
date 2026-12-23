@@ -1,0 +1,56 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+}
+
+.page {
+  display: grid;
+  min-height: 100vh;
+  gap: 10px;
+  grid-template-columns: 200px 1fr 150px;
+  grid-template-rows: auto 1fr auto;
+  grid-template-areas:
+    "header  header  header"
+    "sidebar main    ads"
+    "footer  footer  footer";
+}
+
+/* Give each element its name (no quotes here) */
+.header {
+  grid-area: header;
+  background: #a5d8ff;
+}
+.sidebar {
+  grid-area: sidebar;
+  background: #b2f2bb;
+}
+.main {
+  grid-area: main;
+  background: #fff3bf;
+}
+.ads {
+  grid-area: ads;
+  background: #ffc9c9;
+}
+.footer {
+  grid-area: footer;
+  background: #d0bfff;
+}
+
+.page > * {
+  padding: 20px;
+}
+
+/* On mobile, just redraw the map */
+@media (max-width: 600px) {
+  .page {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    grid-template-areas:
+      "header"
+      "main"
+      "sidebar"
+      "ads"
+      "footer";
+  }
+}
